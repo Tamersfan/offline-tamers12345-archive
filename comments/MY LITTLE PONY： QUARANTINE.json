@@ -7591,7 +7591,22 @@
     "is_favorited": false,
     "_time_text": "9 minutes ago",
     "timestamp": 1789536900,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "it looks like this is still unresolved 😢 the next episode that care and split are in is in the overworld",
+        "like_count": 1,
+        "author_id": "UCLbnE0upDueY7VPnJ8711tA",
+        "author": "@ra3saurus",
+        "author_thumbnail": "https://yt3.ggpht.com/V1SMjp8iUQNv6vXPLR2xqNPe_R_dPg_H3dzYV4aPPLxJ0lr7dmwaMo3-jozHnHtPOwmTba07wQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "2 weeks ago",
+        "timestamp": 1791676800,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "@4:54 wow the collection of almost all of the tamers characters I fucking hate.",
@@ -7605,6 +7620,33 @@
     "is_favorited": false,
     "_time_text": "41 seconds ago",
     "timestamp": 1790024448,
+    "is_pinned": false
+  },
+  {
+    "text": "44:42 his ear??",
+    "like_count": 0,
+    "author_id": "UCrGTTTY12jO1O16I3Ivmg_g",
+    "author": "@MIGHTBEYOUR_LEAHHH",
+    "author_thumbnail": "https://yt3.ggpht.com/Iov5jTmBYRIzHsvijRsPbE0rM2vMI5a_QS4ZX4SZuNTYONDYpJ2t8RV60XjFnXGhvLcD4-yzvw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "13 days ago",
+    "timestamp": 1791763200,
+    "is_pinned": false
+  },
+  {
+    "text": "I wonder if we'll ever come back to this alternate universe",
+    "like_count": 0,
+    "author_id": "UCRqilsZJUIQjSNI2ba38nDw",
+    "author": "@bobbybungalo",
+    "author_thumbnail": "https://yt3.ggpht.com/DfIHM9QgU-8qR-P5PQBlbQT142hJv1VDbvXh4cjDF9tN4qKUvLPtQEFnIFm-qE_00UoBHlIohQ=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@bobbybungalo",
+    "is_favorited": false,
+    "_time_text": "3 minutes ago",
+    "timestamp": 1795148460,
     "is_pinned": false
   }
 ]

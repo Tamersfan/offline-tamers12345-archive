@@ -53,7 +53,104 @@
     "is_favorited": false,
     "_time_text": "3 minutes ago",
     "timestamp": 1783449300,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Big fart😈",
+        "like_count": 1,
+        "author_id": "UCHQLiwHHzUvX8I7e_UxAxfg",
+        "author": "@Thatpinkgirl-x9x",
+        "author_thumbnail": "https://yt3.ggpht.com/1ZZqal-rbj3Ukvewlt4VNestdNAuFRp-44HOqG3bDZOsEeh7uuRuFIE3mjBwIDiAt-nIKTN-Xw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "1 month ago",
+        "timestamp": 1790294400,
+        "is_pinned": false
+      },
+      {
+        "text": "Me to",
+        "like_count": 0,
+        "author_id": "UCGnVq6Muu2hgSp_6Dkle48A",
+        "author": "@RobertoNavoa-gl1we",
+        "author_thumbnail": "https://yt3.ggpht.com/zkpq-DCXDSwE4n8VqOaUxRaDXwLTGslbalYxr6lvvUxWYSy6N2KUXlYZl4kx7-KD1Z787qqO=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "PLAY THIS AT MY WEDDING AND FUNERAL TOO OKAY???",
+        "like_count": 0,
+        "author_id": "UCnj7nEJfa_jH1FFujgHEmXw",
+        "author": "@ornggila-m8",
+        "author_thumbnail": "https://yt3.ggpht.com/ZZWGYoErzNb9eW8NGWjRlxB3545Doy1kIiRosOcWfJtzZ3_oBc9tkznmhkiRVn5e8q5wAegQ6g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "@F @Freakity_Verity_Son yooo bro why u lying about the diamonds",
+        "like_count": 0,
+        "author_id": "UCx3oc9iA42zY-g1VvjD3a4g",
+        "author": "@ImpTheWimp",
+        "author_thumbnail": "https://yt3.ggpht.com/V4eqTxONvQI5cttTnPgxAYMDH34qq5QjgVKHRET4rcHbvh7RB9wGzNOKAV0Bgo6W9rGs_UD8OA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ImpTheWimp",
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1785024000,
+        "is_pinned": false
+      },
+      {
+        "text": "Why",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "1 day ago",
+        "timestamp": 1796169600,
+        "is_pinned": false
+      },
+      {
+        "text": "-",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "1 day ago",
+        "timestamp": 1796169600,
+        "is_pinned": false
+      },
+      {
+        "text": "wtf",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "1 day ago",
+        "timestamp": 1796169600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "This is some fire D&D type ambience!",
@@ -109,7 +206,76 @@
     "is_favorited": false,
     "_time_text": "5 minutes ago",
     "timestamp": 1783449180,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "WHAT.",
+        "like_count": 4,
+        "author_id": "UCnj7nEJfa_jH1FFujgHEmXw",
+        "author": "@ornggila-m8",
+        "author_thumbnail": "https://yt3.ggpht.com/ZZWGYoErzNb9eW8NGWjRlxB3545Doy1kIiRosOcWfJtzZ3_oBc9tkznmhkiRVn5e8q5wAegQ6g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Lol",
+        "like_count": 2,
+        "author_id": "UCZUPZwjaUoB1PQeYaKEYvAw",
+        "author": "@BloxyOmg",
+        "author_thumbnail": "https://yt3.ggpht.com/icn1dIgXS_9OhYZOq2sfhw6Bixhl85sqyMxp9UhHbC-BeQk5661Z0yoP4IpupmLtPR9xbjJbGg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Me pasó lo mismo XD",
+        "like_count": 0,
+        "author_id": "UChbzg5euk9H_ggAwkiplNjw",
+        "author": "@RaTcHe-dog",
+        "author_thumbnail": "https://yt3.ggpht.com/scBCBvtPv-2ga7n9CS4N5QtjdO5L-Z1j8AyGdSSLiMfh6aQxfrQeCph7K6r9tGHs-sYqGsoNBA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "1 month ago",
+        "timestamp": 1790294400,
+        "is_pinned": false
+      },
+      {
+        "text": "Same",
+        "like_count": 0,
+        "author_id": "UC3hafoHJEyoYBDGhKqCCvXA",
+        "author": "@ElizabethDelucaWeatherall",
+        "author_thumbnail": "https://yt3.ggpht.com/ZF0m6J6vB7v6rPi6cGXTbhM8dt_biLhEgenQ-EUQPfTWyv06e4Aa-Xs2GHWYYFLtT1qpT2dvYw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ElizabethDelucaWeatherall",
+        "is_favorited": false,
+        "_time_text": "2 weeks ago",
+        "timestamp": 1795046400,
+        "is_pinned": false
+      },
+      {
+        "text": "I hope it doesn't happen again oh my God",
+        "like_count": 0,
+        "author_id": "UC30h8Nx2c0zieg_4M3OBJ1g",
+        "author": "@j.c.b.7028",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mRjZTlOdtW7s8-r362-dM3Jmztwj6A4xNSn6bGZC0=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@j.c.b.7028",
+        "is_favorited": false,
+        "_time_text": "13 days ago",
+        "timestamp": 1795132800,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "this is adorable :D",
@@ -151,7 +317,22 @@
     "is_favorited": false,
     "_time_text": "8 minutes ago",
     "timestamp": 1783449000,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "INDEAD",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "12 hours ago",
+        "timestamp": 1796180400,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "OMG I LUV THIS, MOONFLOWER YESSSSSS!!!!!!",
@@ -179,7 +360,22 @@
     "is_favorited": true,
     "_time_text": "9 minutes ago",
     "timestamp": 1783448940,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "I am 😭",
+        "like_count": 1,
+        "author_id": "UCplmDpnYRfDtL7tULoRQJ8g",
+        "author": "@kiwizpen",
+        "author_thumbnail": "https://yt3.ggpht.com/r3-LMS0FSr9eZ8kjviuBjNBgXSbaQMLkUq4en_KhPtksf78guEhDNvT4aulEhsODRV4LE2k2mQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Tamers can you make a astro x dyle vid please I'M BEGGING YOU!!! + peak vid btw 💗🥹🥹",
@@ -249,7 +445,22 @@
     "is_favorited": true,
     "_time_text": "10 minutes ago",
     "timestamp": 1783448880,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "There's a bunch more hidden throughou the video as well as other characters!",
+        "like_count": 2,
+        "author_id": "UCEvOnTvFBnDxR0e11qJuP7g",
+        "author": "@Tamers12345MLP",
+        "author_thumbnail": "https://yt3.ggpht.com/DAkiBWAB7Xjs5WIbhqRPFtV8fd1babqiKJgEkPh7mijpheuOoJwg7xJvB0p-gcNUzLRr_ccuDxs=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": true,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "STOP THEY ARE SO CUTE, I CAN'T 😭❤",
@@ -305,7 +516,36 @@
     "is_favorited": false,
     "_time_text": "10 minutes ago",
     "timestamp": 1783448880,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Lol",
+        "like_count": 4,
+        "author_id": "UC0xXoa2JU3txuCiN6UF5HOg",
+        "author": "@Milly-u5y4u",
+        "author_thumbnail": "https://yt3.ggpht.com/MaGVPT2gfb7ffBaqtWSA0X_tGMwnYVWRsRmQa0MAhMBOFK36Os_ZssTU2BzMdhD8RwaBi_hZSg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Wtf it must have been calm 😊",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Love the way you do moonflower.",
@@ -389,7 +629,23 @@
     "is_favorited": true,
     "_time_text": "11 minutes ago",
     "timestamp": 1783448820,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "POV watching it and hearing the fart😂😂😂",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "AAAAA!! PUT THAT SHIT ON LOOP!!!—",
@@ -403,7 +659,48 @@
     "is_favorited": true,
     "_time_text": "11 minutes ago",
     "timestamp": 1783448820,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Eh?-",
+        "like_count": 4,
+        "author_id": "UCHWY26QuOpWabmeBMH4u78A",
+        "author": "@ZenithhissocoolafFRFR",
+        "author_thumbnail": "https://yt3.ggpht.com/DWNfxiEvWQ_1aTTwXwoH5a6NJkxvl7yAipmWxD0hDDzWbOURD0OPTWNYU78Pm2VqZEPFvW0dTNU=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "O-okay..??",
+        "like_count": 3,
+        "author_id": "UCnj7nEJfa_jH1FFujgHEmXw",
+        "author": "@ornggila-m8",
+        "author_thumbnail": "https://yt3.ggpht.com/ZZWGYoErzNb9eW8NGWjRlxB3545Doy1kIiRosOcWfJtzZ3_oBc9tkznmhkiRVn5e8q5wAegQ6g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Omg I love it",
@@ -529,7 +826,35 @@
     "is_favorited": true,
     "_time_text": "11 minutes ago",
     "timestamp": 1783448820,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "No u aren’t",
+        "like_count": 1,
+        "author_id": "UCDGDxI3QtKjOn33zMe7gKqA",
+        "author": "@Heythereskitize",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l_cdb12iEvfbconWqKW89iqSh69jL-NdmjZIuXCkr9Yg3iLzKFdf8SG32lYrR3AmrM9A=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Yes I am",
+        "like_count": 1,
+        "author_id": "UCgquGB3dAMNQZnI1y5aII4g",
+        "author": "@OrAnGe_O0_noob",
+        "author_thumbnail": "https://yt3.ggpht.com/ynudEmKfb0QXd7WSYnUwfNxf4ONFpdTH5F_yjNlBqIlMmLI53shtZS8a4mHYmAaMwbfMmhpQC6c=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "i love this so much",
@@ -557,7 +882,36 @@
     "is_favorited": false,
     "_time_text": "5 minutes ago (edited)",
     "timestamp": 1783450080,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "SAMMMEEEEEEEE!! 🥹🥹",
+        "like_count": 0,
+        "author_id": "UCnj7nEJfa_jH1FFujgHEmXw",
+        "author": "@ornggila-m8",
+        "author_thumbnail": "https://yt3.ggpht.com/ZZWGYoErzNb9eW8NGWjRlxB3545Doy1kIiRosOcWfJtzZ3_oBc9tkznmhkiRVn5e8q5wAegQ6g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Connie’s Pickle sauce",
+        "like_count": 0,
+        "author_id": "UCC0l2SlNX5pyr7cln-QFX1A",
+        "author": "@IEATDOGS-0_ohnoooocries",
+        "author_thumbnail": "https://yt3.ggpht.com/kSlVajbVKAW3kgi3OyVS0LrX-2fsIYq69CWeL5xcGLcusAZnjAyq6Bm3XOnF7DyCeS8eUiL9MQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@IEATDOGS-0_ohnoooocries",
+        "is_favorited": false,
+        "_time_text": "2 days ago",
+        "timestamp": 1796083200,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Hi",
@@ -641,7 +995,22 @@
     "is_favorited": false,
     "_time_text": "9 minutes ago",
     "timestamp": 1783449840,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Tfdym bru-💔",
+        "like_count": 3,
+        "author_id": "UCHWY26QuOpWabmeBMH4u78A",
+        "author": "@ZenithhissocoolafFRFR",
+        "author_thumbnail": "https://yt3.ggpht.com/DWNfxiEvWQ_1aTTwXwoH5a6NJkxvl7yAipmWxD0hDDzWbOURD0OPTWNYU78Pm2VqZEPFvW0dTNU=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "my grandma fell asleep to this and she hasnt woken up my mom told me she was brang into a casket and burried but idk what that means",
@@ -767,7 +1136,22 @@
     "is_favorited": false,
     "_time_text": "8 minutes ago",
     "timestamp": 1783450800,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "WTF there is a fart sound 😂😂😂😂😊",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "thought the description was joking about hidden sprouts 12:06",
@@ -781,7 +1165,22 @@
     "is_favorited": false,
     "_time_text": "8 minutes ago",
     "timestamp": 1783450800,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "and he also appears at 49:57",
+        "like_count": 2,
+        "author_id": "UC8N-sj9daBuicUUnlWMPwyw",
+        "author": "@gulpin3910",
+        "author_thumbnail": "https://yt3.ggpht.com/bydD7Fram7YYgH4N7-0Bt_N1-xgyTN7_c92wQv0I2KotXXJJNGwjPHgJco5qSw7-FcUIwZ7e6vM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Astro and his big pet cat dandy",
@@ -795,7 +1194,36 @@
     "is_favorited": false,
     "_time_text": "10 minutes ago",
     "timestamp": 1783450680,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Wow 👏👏👏👏👏👏 claps",
+        "like_count": 0,
+        "author_id": "UCdIBPFY2UYVSOAeGCoP8QRQ",
+        "author": "@LaviniaLudowich",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_md5VUxzH5yjyJv_IEGemehUPXnmQvty_gdK0OWc6XAOS-XVJ0B1M0OaXt1Bsp6kPB0PA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "4 days ago",
+        "timestamp": 1792540800,
+        "is_pinned": false
+      },
+      {
+        "text": "Hi I Thomas fan",
+        "like_count": 0,
+        "author_id": "UCC70BMIuA7dG_Z_Q713ACsQ",
+        "author": "@sunandmoon8202",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mfGe0g8iXOXq2cMhrFC4VuyX-UcCyPf-ZfHUYIq_k=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@sunandmoon8202",
+        "is_favorited": false,
+        "_time_text": "4 weeks ago",
+        "timestamp": 1793836800,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "PEAK🎉🎉 KEEP UP DA GOOD WORK",
@@ -907,7 +1335,22 @@
     "is_favorited": false,
     "_time_text": "5 minutes ago",
     "timestamp": 1783451940,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Why did u comment 3 times-",
+        "like_count": 1,
+        "author_id": "UC0xXoa2JU3txuCiN6UF5HOg",
+        "author": "@Milly-u5y4u",
+        "author_thumbnail": "https://yt3.ggpht.com/MaGVPT2gfb7ffBaqtWSA0X_tGMwnYVWRsRmQa0MAhMBOFK36Os_ZssTU2BzMdhD8RwaBi_hZSg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "4:32 pff , sprout- 🥹, You have no idea how emotional it makes me; I feel so bad for Astro, and I still don't fully understand why he clings so much to Dandy My baby, GET OUT OF THERE 💔",
@@ -949,7 +1392,22 @@
     "is_favorited": false,
     "_time_text": "6 minutes ago",
     "timestamp": 1783452720,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Same 🥹",
+        "like_count": 1,
+        "author_id": "UCnj7nEJfa_jH1FFujgHEmXw",
+        "author": "@ornggila-m8",
+        "author_thumbnail": "https://yt3.ggpht.com/ZZWGYoErzNb9eW8NGWjRlxB3545Doy1kIiRosOcWfJtzZ3_oBc9tkznmhkiRVn5e8q5wAegQ6g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Aww, how sweet is Astro's innocent love, The sad thing is that Dandy doesn't feel the same way about Astro, that's why things are so awful...🥺",
@@ -963,7 +1421,87 @@
     "is_favorited": true,
     "_time_text": "7 minutes ago",
     "timestamp": 1783452660,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "The fun part is DANDY DOES he just doesnt show it",
+        "like_count": 33,
+        "author_id": "UC_mNzUZrrjIDeAeZY9hpQYg",
+        "author": "@Gurduymain",
+        "author_thumbnail": "https://yt3.ggpht.com/xJrxS_pn3A-kDgdqZNhFBMF4Jtlb3NHVNoN7Io3_bHnKKof0EoxDwLNgOycSsO99j8x3-dN7=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Dandy is a tsundere",
+        "like_count": 14,
+        "author_id": "UC4M14hbpQTWLs4lOAylTnsA",
+        "author": "@Evasukiebaby124",
+        "author_thumbnail": "https://yt3.ggpht.com/5S5Y7yB0uACmmC0Hq-nC-iO8Z_2KMhXfI6G4C1jlnc6nYRIlb18-6gEIF1BYAiknZ00wj_BZ7w=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Yeah🥺",
+        "like_count": 1,
+        "author_id": "UCybUF97kGr7-Au3a96DrK7g",
+        "author": "@DanielBA-z9u",
+        "author_thumbnail": "https://yt3.ggpht.com/lUZNWK1TsjOZ5TMr941qK0Wv95rZlq3gTBiW884ryD8FfNLhxDFCa2T6dx2J6xHasLZzKpz7=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Bro FR the toons be PISSING ME OFF bro like fr 😭im like a highly empathetic person so when I see Dandy (or ANY TOON) acting a FOOL it pmo srsly 💀💀💀",
+        "like_count": 1,
+        "author_id": "UCk41LhgiRDScImeD2ZM1RzA",
+        "author": "@Keychain_Stars",
+        "author_thumbnail": "https://yt3.ggpht.com/qK6_bH8Tjug-WqRmLwoUA5i8sP_LpMOyihFjtpeKxB4dI0eWAzI9yfw3jIEL6EycpNVUbEEOZvI=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Hes a crippling narcissist that has torn apart other relationships hes had because hes unable to stand the idea of having an equal or being vulnerable to someone. might be head canon but we can clearly see he feels the same, i like to think that after what happened with dyle he doesnt pursue astro because hes afraid of what would happen to astro if they couldnt make it work.",
+        "like_count": 1,
+        "author_id": "UCIaVUwo4kj3gTfgPyAA1byw",
+        "author": "@Completely_flawless",
+        "author_thumbnail": "https://yt3.ggpht.com/2hl9K_hrTtNLxiRW3lY0gpC9yWR0WgcRBd5VR9f1rSP3H8uLhz41YLfT3Ld66OYh0rL3G9yV=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "Literally me cuz I get too atached to ppl:P",
+        "like_count": 8,
+        "author_id": "UCf3sjk-0Fv2QXiEetaQBRrw",
+        "author": "@Catpisy27",
+        "author_thumbnail": "https://yt3.ggpht.com/tSYoY2bE-MoW_VX4Vee0wNINggL-piENC2ke-7a8rxP7WNSQQjMJrAijBFiq6gy1OvsNe7QJzQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "When will pebble be in your next dam episode",
@@ -1075,7 +1613,22 @@
     "is_favorited": false,
     "_time_text": "4 minutes ago",
     "timestamp": 1783456440,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "The're somewhere~ The first one is withing the first 5 minutes",
+        "like_count": 1,
+        "author_id": "UCEvOnTvFBnDxR0e11qJuP7g",
+        "author": "@Tamers12345MLP",
+        "author_thumbnail": "https://yt3.ggpht.com/DAkiBWAB7Xjs5WIbhqRPFtV8fd1babqiKJgEkPh7mijpheuOoJwg7xJvB0p-gcNUzLRr_ccuDxs=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": true,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago (edited)",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "New owner of Dandy's World trust 🤧🤧",
@@ -1243,7 +1796,22 @@
     "is_favorited": true,
     "_time_text": "9 minutes ago",
     "timestamp": 1783461540,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Why will this red bastard never leave me alone",
+        "like_count": 0,
+        "author_id": "UCIaVUwo4kj3gTfgPyAA1byw",
+        "author": "@Completely_flawless",
+        "author_thumbnail": "https://yt3.ggpht.com/2hl9K_hrTtNLxiRW3lY0gpC9yWR0WgcRBd5VR9f1rSP3H8uLhz41YLfT3Ld66OYh0rL3G9yV=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "i hate how astro's kindness is just not appreciated hes just so sweet for saving dyle (it was a dream) cosmo (cosmos punishment) and more th- he even got bullied and beaten up by sprout 2 tumes i just wanna make an art out of this tamers can i?",
@@ -1257,7 +1825,48 @@
     "is_favorited": true,
     "_time_text": "10 minutes ago",
     "timestamp": 1783461480,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "ASTRO DESERVES THE WORLD NOT THE HARSH TREATMENT ☹️",
+        "like_count": 0,
+        "author_id": "UCjEhzithADeC6BO7YLb8Seg",
+        "author": "@HATKID4LIFEE",
+        "author_thumbnail": "https://yt3.ggpht.com/6m1CekkozuVNBf4SRhHXggETCIPcNStmbI-xnaYFsM1oohFJDea4aJnij1QI2GQBmliTjMOnBQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "The fact that Astro has arguably the strongest toon ability in Tamers' universe and instead of abusing it he only uses it very rarely really highlights his humble nature.",
+        "like_count": 0,
+        "author_id": "UCmaW1j1CXQaK342gMTPu36g",
+        "author": "@Ihnele",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m2z_6nrx2hTKYubnynyp7UJZeZh_JHiyINUMR_pgrE9q4=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      },
+      {
+        "text": "He fucking shot dyle.",
+        "like_count": 0,
+        "author_id": "UCIaVUwo4kj3gTfgPyAA1byw",
+        "author": "@Completely_flawless",
+        "author_thumbnail": "https://yt3.ggpht.com/2hl9K_hrTtNLxiRW3lY0gpC9yWR0WgcRBd5VR9f1rSP3H8uLhz41YLfT3Ld66OYh0rL3G9yV=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Astro don't know thinking know so good lucky dandy",
@@ -1299,7 +1908,22 @@
     "is_favorited": false,
     "_time_text": "7 minutes ago",
     "timestamp": 1783468920,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "you keep saying when you'll post it and when i check ur channel its not there😭",
+        "like_count": 0,
+        "author_id": "UCcs7oBg3T3lVbx5VldCThtw",
+        "author": "@CocoaBonbonington",
+        "author_thumbnail": "https://yt3.ggpht.com/YT9qck4gEa3HDV5T-R1VwMaD69MDdwBq6qJooCbZWWQ5OpLh0Uo30oYEwLBDATb5C-96WGSRww=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "WHERE DID THE STRAWBERRY CAME FROM😭",
@@ -1369,7 +1993,22 @@
     "is_favorited": false,
     "_time_text": "1 minute ago",
     "timestamp": 1783474620,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "dog its tamers, i cant think of a single group without some form of domestic violence. Comparatively speaking dandy is less abusive then sprout by a lot, shrimpo is a violent dickehad to finn, soulvestor is a literal groomer, dandy is probably one of the better characters and theyre not even really partners.",
+        "like_count": 0,
+        "author_id": "UCIaVUwo4kj3gTfgPyAA1byw",
+        "author": "@Completely_flawless",
+        "author_thumbnail": "https://yt3.ggpht.com/2hl9K_hrTtNLxiRW3lY0gpC9yWR0WgcRBd5VR9f1rSP3H8uLhz41YLfT3Ld66OYh0rL3G9yV=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "What Kind of Music is This?",
@@ -1383,7 +2022,22 @@
     "is_favorited": false,
     "_time_text": "10 minutes ago",
     "timestamp": 1783475940,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Prob classical music without lyrics since the tune and the instrument playing",
+        "like_count": 0,
+        "author_id": "UC3LwHiqVD-kCkJr3o01ziZw",
+        "author": "@Laceshelf",
+        "author_thumbnail": "https://yt3.ggpht.com/KuO1ClimGBjpf6i6X1PN1p_Iz0cgC6DWS0UWcihshO2T023cKjoJhEsX5Ju5GTwfmsL-4hUPI90=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Bro ts is adorable 😍 ima play t tongue",
@@ -1579,7 +2233,22 @@
     "is_favorited": false,
     "_time_text": "10 minutes ago",
     "timestamp": 1783503780,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Astro already had his punishment, he was crucified but escaped",
+        "like_count": 0,
+        "author_id": "UC3LwHiqVD-kCkJr3o01ziZw",
+        "author": "@Laceshelf",
+        "author_thumbnail": "https://yt3.ggpht.com/KuO1ClimGBjpf6i6X1PN1p_Iz0cgC6DWS0UWcihshO2T023cKjoJhEsX5Ju5GTwfmsL-4hUPI90=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "PEAKKK",
@@ -1621,7 +2290,35 @@
     "is_favorited": false,
     "_time_text": "2 minutes ago",
     "timestamp": 1783510560,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "WAIT NOBODY REPLY WITH WHO IT IS I NEED TO REACH THE PART FIRST WITH MY SLOW AHH IM AT 2:49  RN",
+        "like_count": 4,
+        "author_id": "UCKgUz0Pi2J5P9m3-iH4sApA",
+        "author": "@trublu1009",
+        "author_thumbnail": "https://yt3.ggpht.com/83BCeCfcvldxRUtLgqJOlyqA4owa5M3oY7PqxH1ae7BJoOZkZzM75Lk903HNHBZYK--GSyih=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "2 months ago",
+        "timestamp": 1787616000,
+        "is_pinned": false
+      },
+      {
+        "text": "Why is he here- 😨",
+        "like_count": 1,
+        "author_id": "UCO21b2VqD3Jv678cgzCpSDQ",
+        "author": "@Onyx_Is_Kewler",
+        "author_thumbnail": "https://yt3.ggpht.com/wdWP-pPg0rvFvEeMkT1wbCEcD-dlZQ4c_D_blU_NGFgPlKyPeEQR2OgsqK0HpB0dx23gcuDkoQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "I love lt❤❤",
@@ -1747,7 +2444,22 @@
     "is_favorited": false,
     "_time_text": "7 minutes ago",
     "timestamp": 1783548960,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "WRONG GAME BRO",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "12 hours ago",
+        "timestamp": 1796180400,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Dude just post a new episode of the Dandy's World stuff- this is too peak",
@@ -2069,7 +2781,22 @@
     "is_favorited": false,
     "_time_text": "6 hours ago",
     "timestamp": 1783749600,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "And dandy is licking astro",
+        "like_count": 0,
+        "author_id": "UCRUVXUmijVR5jQkmaA9iFIg",
+        "author": "@dieor666",
+        "author_thumbnail": "https://yt3.ggpht.com/VtpglDzwesdayZiT_PqbiLkabFFlF3wCXBN3ehSIkAxNncc0YtZzDUhzyFKs2jaFOGu_C_P_dg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 months ago",
+        "timestamp": 1784937600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Aw my baby ( Astro)",
@@ -2181,7 +2908,22 @@
     "is_favorited": false,
     "_time_text": "5 minutes ago",
     "timestamp": 1783946940,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Dandy❤❤❤❤❤❤",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "I LOVE YOU",
@@ -2349,7 +3091,37 @@
     "is_favorited": false,
     "_time_text": "1 minute ago",
     "timestamp": 1784357040,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Try it😊",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      },
+      {
+        "text": "It’s amazing😊😊😅",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Love the DW fandom, sick of ya'll attacking everything that exists and saying \"THIS IS WHO THEY REALLY ARE\" about characters and even real people. Tamers is a fan channel. What he makes is not canon to DW, bud.",
@@ -2433,7 +3205,22 @@
     "is_favorited": false,
     "_time_text": "10 minutes ago",
     "timestamp": 1786001640,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "tamers.",
+        "like_count": 0,
+        "author_id": "UCxeoQ_6WbCH1T2i2N1M1Nhg",
+        "author": "@Dyzweone",
+        "author_thumbnail": "https://yt3.ggpht.com/FWBhunAlXhSSMxTTtGNmAtyOmZ849fOjb6CjE69zksvvCKxkOR8bMO8IPKd75dQRoXg5MSTdbI8=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "2 months ago",
+        "timestamp": 1787616000,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "DaNdY iS bIg As HeLl",
@@ -2657,7 +3444,22 @@
     "is_favorited": false,
     "_time_text": "24 seconds ago",
     "timestamp": 1788581154,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Agreed❤😊❤❤❤ 5:27 😊😊😊",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Thefartbro",
@@ -2699,7 +3501,22 @@
     "is_favorited": false,
     "_time_text": "2 minutes ago",
     "timestamp": 1790229840,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Nooooooooooo😂",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Dandy, if you don't want astro, give em to me.",
@@ -2727,6 +3544,379 @@
     "is_favorited": false,
     "_time_text": "7 minutes ago",
     "timestamp": 1791011760,
+    "is_pinned": false
+  },
+  {
+    "text": "Cute",
+    "like_count": 0,
+    "author_id": "UCEaqwd5Mpi5lqrtoJzR8HUg",
+    "author": "@Factyfartp",
+    "author_thumbnail": "https://yt3.ggpht.com/3QEXwh1WrAIoV_4V7N4Fdl2A7f2t7rEVGnsthqAsYAF1Z5gyRrTjOzc0VNjtqIZ0WTOWZh82jVE=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "3 days ago",
+    "timestamp": 1792627200,
+    "is_pinned": false
+  },
+  {
+    "text": "ITS TO CUTE I CAN'T STOP LOOKING AT IT❤❤❤❤❤ falls asleep i need to watch dis 2 times cuz i sleep for more than an hour. Instantly goes back to sleep",
+    "like_count": 0,
+    "author_id": "UCdIBPFY2UYVSOAeGCoP8QRQ",
+    "author": "@LaviniaLudowich",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_md5VUxzH5yjyJv_IEGemehUPXnmQvty_gdK0OWc6XAOS-XVJ0B1M0OaXt1Bsp6kPB0PA=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "4 days ago",
+    "timestamp": 1792540800,
+    "is_pinned": false
+  },
+  {
+    "text": "It is good cuz I have a dandy and pebbles plush",
+    "like_count": 0,
+    "author_id": "UCSt6S8LbgmYfCtxczpV-XRA",
+    "author": "@squirm-s3s",
+    "author_thumbnail": "https://yt3.ggpht.com/zCumFncDG602B-XfixMvAF3g1ZB7EMh6YpXCgeWTvD3ZaY05BFitJJGakZ57pv6fb32OWWqF0jE=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "7 days ago",
+    "timestamp": 1792281600,
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "I want all of the plushys",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      },
+      {
+        "text": "😊😊😊😊😊",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@devann4257",
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
+  },
+  {
+    "text": "Why is sprout here- 4:33  12:07 40:53 42:24 49:58 1:02:05 1:05:52 bro I want to sleep👹👹",
+    "like_count": 0,
+    "author_id": "UCQOAl_mK50BNvZF8VgNjbLQ",
+    "author": "@Bellatheoriginal",
+    "author_thumbnail": "https://yt3.ggpht.com/ZajYNzP_yegR5So0h1WkWKpuJqE_XCULAPGPhbxz6GSiWp0bbeOo_SWJZ-Q9hqQDgwm3lzsXn4E=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "9 days ago (edited)",
+    "timestamp": 1792108800,
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Me too",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
+  },
+  {
+    "text": "I found a hidden sprout! He's in 4:32",
+    "like_count": 0,
+    "author_id": "UCL7QHK3Zigrcf3ftmGLW6CQ",
+    "author": "@atiqahibrahim2749",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_ngQMn4Fto_gM1L8AHskWVFRwpn9pXeWW7-sMtx1p0rg2HO=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "11 days ago",
+    "timestamp": 1791936000,
+    "is_pinned": false
+  },
+  {
+    "text": "😮",
+    "like_count": 0,
+    "author_id": "UCXAQeW2bVbCXh_OvLpes1Hg",
+    "author": "@Alex-v2q9m",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lImVEFshLCzwKPwsKil_wI44W3fLO5VgHisdM_-Jtm5ZMsPSMXFTRot9-tSU3zW38Ftw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "2 weeks ago",
+    "timestamp": 1791676800,
+    "is_pinned": false
+  },
+  {
+    "text": "I love this ❤",
+    "like_count": 0,
+    "author_id": "UC_8bLxxyeXEUbQbDKhjmDcw",
+    "author": "@EPICASTROFAN",
+    "author_thumbnail": "https://yt3.ggpht.com/JEcw-ay59olNnLNVeeGXMQsBj1PWtvwrPtKpgYUI79_Z9r9FCPotJPTdhvTHXusPyzIwMVaGVg=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "2 weeks ago",
+    "timestamp": 1791676800,
+    "is_pinned": false
+  },
+  {
+    "text": "What's with the fart lol",
+    "like_count": 0,
+    "author_id": "UCR4E5KQDtkBuL7MHkriXqzw",
+    "author": "@catnapgoblin",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lZDaSyPsFEnFop4oXGNf8wd_f3oeZgSdHRda5yzbTMLI4O52nxmliE1UE3aqdj0tFXKA=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "2 weeks ago",
+    "timestamp": 1791676800,
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "😂😂😂😂😂",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "3 weeks ago",
+        "timestamp": 1794441600,
+        "is_pinned": false
+      }
+    ]
+  },
+  {
+    "text": "4:31 what was that!?",
+    "like_count": 0,
+    "author_id": "UCSAPMyqbfJj-YlFzWggslPA",
+    "author": "@MuhammadIkhsanRifai-d4i",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mzwk73fmnfDwFs4aca8l6kkQx6GyTAVAtENSyHlH_Zex_oOyaCVbcQl_w7mzDMX7MLRg=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@MuhammadIkhsanRifai-d4i",
+    "is_favorited": false,
+    "_time_text": "5 minutes ago",
+    "timestamp": 1793545140,
+    "is_pinned": false
+  },
+  {
+    "text": "Trying to sleep and hearing the fart😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂",
+    "like_count": 0,
+    "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+    "author": "@devann4257",
+    "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@devann4257",
+    "is_favorited": false,
+    "_time_text": "47 seconds ago",
+    "timestamp": 1793846709,
+    "is_pinned": false
+  },
+  {
+    "text": "Some more to add Vee shelly pebble cosmo and sprout o and boxtin alll twisteds 😊",
+    "like_count": 1,
+    "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+    "author": "@devann4257",
+    "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@devann4257",
+    "is_favorited": false,
+    "_time_text": "7 minutes ago",
+    "timestamp": 1793847240,
+    "is_pinned": false
+  },
+  {
+    "text": "I play the real game and i have shrimpo rebeca boxtin and poppy 🎉😂😂😅😊😊😢😢❤",
+    "like_count": 0,
+    "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+    "author": "@devann4257",
+    "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@devann4257",
+    "is_favorited": false,
+    "_time_text": "35 seconds ago",
+    "timestamp": 1793938520,
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "I still have the same ones😢",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "2 days ago",
+        "timestamp": 1796083200,
+        "is_pinned": false
+      }
+    ]
+  },
+  {
+    "text": "The sprout the actual strawberry fart at the end is crazy",
+    "like_count": 0,
+    "author_id": "UC9w9b7AOzyWtzr7Kkflamuw",
+    "author": "@honcho_dud",
+    "author_thumbnail": "https://yt3.ggpht.com/PafhUNu48DkFhElUlyWGlHpccBHVyUJobf4bsesNqPdCgy8Rx-rrNz_KeFJgwAQ3V80fD_pFfQ=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@honcho_dud",
+    "is_favorited": false,
+    "_time_text": "4 minutes ago",
+    "timestamp": 1794400920,
+    "is_pinned": false
+  },
+  {
+    "text": "4:32 whyyy",
+    "like_count": 1,
+    "author_id": "UCjFPums8fap6Gz9eQU4_Dsg",
+    "author": "@NghiênBùi-x7p",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l3w5pHbAbv1UvTOPK0opzB0B7dPW0ZNUdarnydvhKgG4l6j3Av59TtPzgAeNOLj7pxDQ=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@Nghi%C3%AAnB%C3%B9i-x7p",
+    "is_favorited": false,
+    "_time_text": "4 minutes ago",
+    "timestamp": 1794880320,
+    "is_pinned": false
+  },
+  {
+    "text": "I listen to this and I herd a fart whyyyyyyyyyyyyyyyy",
+    "like_count": 0,
+    "author_id": "UC3Dny844aN4088SINf23llg",
+    "author": "@r4v4gerchippatato39",
+    "author_thumbnail": "https://yt3.ggpht.com/SkvoD5-UMm-322vOVdi6DXP8IACZqIAWMbRw2iNWp1mFNQ4vpVVFvFkBvGFMVo7Jaaste4cZRqQ=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@r4v4gerchippatato39",
+    "is_favorited": false,
+    "_time_text": "11 minutes ago",
+    "timestamp": 1794969720,
+    "is_pinned": false
+  },
+  {
+    "text": "😮😮😮❤❤❤❤",
+    "like_count": 0,
+    "author_id": "UCm0IQKN-Zdjqb96GJ0wyKhg",
+    "author": "@MaeBray-m2v",
+    "author_thumbnail": "https://yt3.ggpht.com/SxIV7MSFm5RcAfjoXauTcZQKrbIwkeisWqz5wDlCMT-VX-zPn8huXJVNLDZqpoOBwznaOsamSg=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@MaeBray-m2v",
+    "is_favorited": false,
+    "_time_text": "6 minutes ago",
+    "timestamp": 1795042020,
+    "is_pinned": false
+  },
+  {
+    "text": "..think of FART?",
+    "like_count": 0,
+    "author_id": "UCgdcOPJg2Zr3bP282bOLafQ",
+    "author": "@Shelly-offical-y4b",
+    "author_thumbnail": "https://yt3.ggpht.com/xErxrAL7BJk9UfcZUZqmwtFJQynsQ0-DTCdfUPNJL_dFMiAaMdrmtqMYE4C3nlU5nxI0ziXd=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@Shelly-offical-y4b",
+    "is_favorited": false,
+    "_time_text": "7 minutes ago",
+    "timestamp": 1795103100,
+    "is_pinned": false
+  },
+  {
+    "text": "The sprout fart 😭",
+    "like_count": 0,
+    "author_id": "UCEq6Nc3iE7wB3b4eB1o6-hQ",
+    "author": "@Fruitjuice5678",
+    "author_thumbnail": "https://yt3.ggpht.com/n3Y9doT-2Jn8UgG7Dl38Yzoxup42lJuof-EBiEsE3YfqSO6K-08l7dkltx75pVV-1wZXV4Yj=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@Fruitjuice5678",
+    "is_favorited": false,
+    "_time_text": "13 minutes ago",
+    "timestamp": 1795730940,
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Yaaa😂",
+        "like_count": 0,
+        "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+        "author": "@devann4257",
+        "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "is_favorited": false,
+        "_time_text": "2 days ago",
+        "timestamp": 1796083200,
+        "is_pinned": false
+      }
+    ]
+  },
+  {
+    "text": "WTF😮😊",
+    "like_count": 0,
+    "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+    "author": "@devann4257",
+    "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "1 day ago",
+    "timestamp": 1796169600,
+    "is_pinned": false
+  },
+  {
+    "text": "Why😮",
+    "like_count": 0,
+    "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+    "author": "@devann4257",
+    "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "1 day ago",
+    "timestamp": 1796169600,
+    "is_pinned": false
+  },
+  {
+    "text": "It is just vary calm and soothing until the fart😂😂😂😂😊😊😅😅😅",
+    "like_count": 1,
+    "author_id": "UC20iWO6mw4uIORWQiExAFAw",
+    "author": "@devann4257",
+    "author_thumbnail": "https://yt3.ggpht.com/HopvwpBEOzcMjSBzXtLIvipGoQn9ox0Da86VoxKS_4jPBTcrNwLtKcRbxFsmt8D1GATacfZ7Mw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "is_favorited": false,
+    "_time_text": "2 days ago",
+    "timestamp": 1796083200,
     "is_pinned": false
   }
 ]

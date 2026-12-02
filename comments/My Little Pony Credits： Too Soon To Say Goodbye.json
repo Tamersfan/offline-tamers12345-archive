@@ -491,7 +491,23 @@
     "is_favorited": false,
     "_time_text": "12 minutes ago",
     "timestamp": 1772013600,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "https://youtu.be/GnEn6WGFJQE?is=zEq8hLIlmDIddkpV",
+        "like_count": 0,
+        "author_id": "UC11pOEqgS5ZSlneluDv_UuQ",
+        "author": "@cujemi55",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nc7lUPjBwu4UYUDjOEfupszLsFYbmdUeFd92d055FC3FY=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@cujemi55",
+        "is_favorited": false,
+        "_time_text": "2 months ago",
+        "timestamp": 1787616000,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Pink blood?",

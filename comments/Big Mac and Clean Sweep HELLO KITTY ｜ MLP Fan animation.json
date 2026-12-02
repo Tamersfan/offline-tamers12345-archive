@@ -95,7 +95,23 @@
     "is_favorited": false,
     "_time_text": "9 minutes ago",
     "timestamp": 1788715500,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "Fr",
+        "like_count": 0,
+        "author_id": "UCRzon05qXeEx397Y0zbFttw",
+        "author": "@DahliaDrawsDesign",
+        "author_thumbnail": "https://yt3.ggpht.com/c7CnpfdW0tDEzXRJC2foZG7cxT_Uy3TAZH6B-3lJTpFz0sBxvZ0b2nRiKwNQR1NMu0pK-se_=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@DahliaDrawsDesign",
+        "is_favorited": false,
+        "_time_text": "1 month ago",
+        "timestamp": 1790294400,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "Lofi Applesweep beats to study/listen to",
@@ -151,6 +167,20 @@
     "is_favorited": false,
     "_time_text": "3 minutes ago",
     "timestamp": 1788905820,
+    "is_pinned": false
+  },
+  {
+    "text": "I cant believe it took me this long to notice Soarin in the window lmao",
+    "like_count": 0,
+    "author_id": "UCHgtoUJ3QlQFPxD4XjV2lhQ",
+    "author": "@LayingLionII",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lH1zJmlsA1WqGJZyMpgTbIfXRnmiC714MlofQqnMaTuRgkpG4o42a60HhOGPyJpAPAuA=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@LayingLionII",
+    "is_favorited": false,
+    "_time_text": "9 minutes ago",
+    "timestamp": 1793843940,
     "is_pinned": false
   }
 ]

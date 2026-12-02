@@ -8,16 +8,6 @@
     window.SubtitlesOctopusWorkerUrl = 'libs/libass/subtitles-octopus-worker.js';
 
     document.addEventListener('DOMContentLoaded', () => {
-      // Video player load msg
-      const video = document.getElementById('player-video');
-      if (video) {
-        video.addEventListener('loadedmetadata', () => {
-          console.log("✅ Video metadata loaded — loading .ass subtitles...");
-        });
-      } else {
-        console.error("❌ Video element with ID 'player-video' not found.");
-      }
-
       // === THEME LOADING LOGIC ===
       const storedTheme = localStorage.getItem('theme') || 'dark';
       document.body.setAttribute('data-theme', storedTheme);
@@ -146,26 +136,10 @@
               <option value="normal">Normal</option>
               <option value="theater">Theater</option>
             </select>
-            <label for="volumeSlider">Volume:</label>
-            <input type="range" id="volumeSlider" min="0" max="1" step="0.01" onchange="setVolume(this.value)">
-            <label for="speedSelector">Speed:</label>
-            <select id="speedSelector" onchange="setPlaybackSpeed(this.value)">
-              <option value="0.25">0.25x</option>
-              <option value="0.5">0.5x</option>
-              <option value="1" selected>1x</option>
-              <option value="1.25">1.25x</option>
-              <option value="1.5">1.5x</option>
-              <option value="2">2x</option>
-            </select>
-            <!-- FULLSCREEN BUTTON REMOVED FROM HERE -->
             <button id="screenshot-btn" title="Take Screenshot">📸 Screenshot</button>
             <button id="gif-btn" title="Create GIF">Create GIF</button>
             <button id="clip-btn" title="Create Clip">Make Clip</button>
             <button onclick="toggleChat()">Toggle Chat</button>
-            <label for="subtitleSelector" id="subtitle-label" style="display:none;">Subtitles:</label>
-            <select id="subtitleSelector" style="display:none;">
-              <option value="">None</option>
-            </select>
           </div>
           <div id="gif-export-container" style="display:none; margin-top:18px; background:#222; padding:12px; border-radius:8px; max-width:440px;">
             <div id="gif-frames-thumbnails" style="margin-top:12px; display:flex; gap:4px; flex-wrap:wrap;"></div>
@@ -214,15 +188,10 @@
           <div id="player-layout">
             <div id="video-wrapper">
               <h2 id="player-title"></h2>
-              <div id="video-fullscreen-container" style="position: relative;">
-                <!-- SINGLE FULLSCREEN TOGGLE BUTTON HERE -->
-                <button id="fullscreen-btn" title="Toggle Fullscreen" aria-label="Toggle Fullscreen"
-                  style="position:absolute;top:18px;right:18px;z-index:1001;font-size:1.5em;background:rgba(32,32,32,0.4);color:#fff;border:none;border-radius:6px;padding:4px 10px;cursor:pointer;">
-                  ⛶
-                </button>
-                <video id="player-video" controls controlsList="nofullscreen">
-                  <track id="video-subtitle" kind="subtitles" label="English" srclang="en">
-                </video>
+              <div class="player-wrap">
+                <div id="video-fullscreen-container" class="player">
+                  <video id="player-video" controls controlslist="nodownload" playsinline preload="metadata"></video>
+                </div>
               </div>
               <p id="player-description"></p>
               <p><span id="player-date"></span></p>
@@ -240,6 +209,7 @@
         <h3 style="margin-bottom:10px;">Queue</h3>
         <div style="margin-bottom:8px;">
           <button id="shuffle-playlist-btn" type="button">Shuffle</button>
+          <button id="loop-playlist-btn" type="button" aria-pressed="false">Loop</button>
           <button id="reverse-playlist-btn" type="button">Reverse</button>
         </div>
         <div id="playlist-queue" class="playlist-queue"></div>
@@ -444,6 +414,8 @@
     <div id="main-download-label" style="font-size:13px;margin-top:6px;text-align:right;"></div>
   </div>
 
+  <script defer src="video-player-controls.js"></script>
+  <script defer src="video-loop.js"></script>
   <script type="module" src="script.js"></script>
   <script src="deviantart.js"></script>
   <script src="tumblr.js"></script>
@@ -511,25 +483,6 @@ window.addEventListener('DOMContentLoaded', function() {
     maybeStartMatrix();
   })();
 
-    // === FULLSCREEN TOGGLE LOGIC ===
-  const fsBtn = document.getElementById('fullscreen-btn');
-  const fsContainer = document.getElementById('video-fullscreen-container');
-
-  function isFullscreen() {
-    return document.fullscreenElement != null;
-  }
-
-  function toggleFullscreen() {
-    if (isFullscreen()) {
-      document.exitFullscreen();
-    } else {
-      fsContainer.requestFullscreen();
-    }
-  }
-
-  if (fsBtn && fsContainer) {
-    fsBtn.onclick = toggleFullscreen;
-  }
 });
 </script>
 </body>

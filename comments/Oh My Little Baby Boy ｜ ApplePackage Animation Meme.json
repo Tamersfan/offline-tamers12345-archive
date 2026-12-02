@@ -95,7 +95,23 @@
     "is_favorited": false,
     "_time_text": "13 minutes ago",
     "timestamp": 1788706260,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "YES",
+        "like_count": 1,
+        "author_id": "UCTUHhPzj8hzbnw7vqYkxGPg",
+        "author": "@Niconifilmz",
+        "author_thumbnail": "https://yt3.ggpht.com/Ewp_o37gcsD4RYegygJ9Ywj5j31_eKg03bC8hHuDwXFVwkQFjAUGKD2Ya6ZO1cgdEcwHU4ngEg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Niconifilmz",
+        "is_favorited": false,
+        "_time_text": "1 month ago",
+        "timestamp": 1790294400,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "TAMERS IT'S 3AM FOR ME",
@@ -109,7 +125,23 @@
     "is_favorited": false,
     "_time_text": "13 minutes ago",
     "timestamp": 1788707160,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "OOP-",
+        "like_count": 1,
+        "author_id": "UCt9seaVMCyYi1q9Nl8ZPvnA",
+        "author": "@ෆVee_chipi_chapaෆ",
+        "author_thumbnail": "https://yt3.ggpht.com/gg23WO_6zDBkPKRnVXEL59MyNp6q0sM7fWAQJZOi8Z9fjmCT8gjQtHPiWjNpzZApJxJj9LdI_KA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@%E0%B7%86Vee_chipi_chapa%E0%B7%86",
+        "is_favorited": false,
+        "_time_text": "1 month ago",
+        "timestamp": 1790294400,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "MLP Accurate Gay HORSES 🗣📢🔥🔥🔥",
@@ -375,6 +407,20 @@
     "is_favorited": false,
     "_time_text": "6 minutes ago",
     "timestamp": 1791154500,
+    "is_pinned": false
+  },
+  {
+    "text": "Cute",
+    "like_count": 0,
+    "author_id": "UCWh4ehMayFpzW9RtW_90dwg",
+    "author": "@Astro1234-i6s",
+    "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_li0yM6cYLIOWjD11MRFrJBTyO1UpGuxl0HXyI_Shaix_AohWC1X6iVYA2plRVEmtsyaw=s88-c-k-c0x00ffffff-no-rj",
+    "author_is_uploader": false,
+    "author_is_verified": false,
+    "author_url": "https://www.youtube.com/@Astro1234-i6s",
+    "is_favorited": false,
+    "_time_text": "6 minutes ago",
+    "timestamp": 1792979100,
     "is_pinned": false
   }
 ]

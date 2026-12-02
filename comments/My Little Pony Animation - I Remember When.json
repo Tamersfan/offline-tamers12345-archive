@@ -1375,7 +1375,23 @@
     "is_favorited": false,
     "_time_text": "5 minutes ago",
     "timestamp": 1780105800,
-    "is_pinned": false
+    "is_pinned": false,
+    "replies": [
+      {
+        "text": "I ship them with failure",
+        "like_count": 0,
+        "author_id": "UCS6j4iN53rDbRMthksrUYGQ",
+        "author": "@nouhowlmao2809",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mJvHIl7UBqSasxnwEu52cbkHBFtYASo7esE_J0yRkvpQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@nouhowlmao2809",
+        "is_favorited": false,
+        "_time_text": "1 month ago",
+        "timestamp": 1790294400,
+        "is_pinned": false
+      }
+    ]
   },
   {
     "text": "So cool",
